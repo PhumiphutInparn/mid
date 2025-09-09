@@ -1,0 +1,46 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.logo{
+    background-color: rgb(78, 205, 231);
+    
+}
+
+.nav{
+    background-color: rgb(202, 193, 193);
+}
+
+.nav a{
+    padding: 5px;
+    text-decoration: none;
+    color: black;
+    padding-top: 20px;
+    
+}
+
+.login {
+    float: right;
+    background-color: aliceblue;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 3px;
+
+}
+
+.login a{
+    color:  rgb(78, 205, 231);
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 12px;
+}
+
+
+
+
+
